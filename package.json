@@ -1,0 +1,13 @@
+{
+  "name": "yantai-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "砚台 · 刷题台 —— 习近平新时代中国特色社会主义思想题库（自有账号体系）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

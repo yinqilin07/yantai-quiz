@@ -1,0 +1,9 @@
+node_modules/
+# 本地账号库：里面有别人（和你自己）的密码哈希，绝对不要传上 GitHub
+data/users.json
+data/users.json.tmp
+# 本地临时工具
+tools/
+shots/
+*.log
+.DS_Store

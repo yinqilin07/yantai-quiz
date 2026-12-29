@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: yantai-quiz
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: node server.js
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      # 下面两个在 Render 后台手动填（Upstash 控制台复制），不要写进仓库
+      - key: UPSTASH_REDIS_REST_URL
+        sync: false
+      - key: UPSTASH_REDIS_REST_TOKEN
+        sync: false
